@@ -1,90 +1,83 @@
 ---
-import { ArrowDown, ArrowUpRight, BadgeCheck, GitPullRequest, Mail, MapPin, ShieldCheck, Terminal } from '@lucide/astro';
+import { ArrowDown, ArrowUpRight, Bot, BriefcaseBusiness, Braces, GitPullRequest, Mail, ShieldCheck, Sparkles } from '@lucide/astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 
 const metrics = [
-  { value: 'v0.1.8', label: 'Secure Engine stable release' },
-  { value: 'Rust', label: 'local-first security tooling' },
-  { value: 'Linux', label: 'upstream compatibility work' },
-  { value: 'Invited', label: 'security research seminar at MPI-SP' },
+  { value: '2028', label: 'expected Software Engineering graduation · April' },
+  { value: 'Mitiquete', label: 'Software Engineer & Tech Lead' },
+  { value: 'Rust', label: 'SecureFlow and Secure Engine work' },
+  { value: 'Remote', label: 'internship-ready across global teams' },
 ];
 
 const selectedWork = [
   {
-    project: 'Open-source contributions',
-    scope: 'Focused fixes across Rust and Linux tooling, structured-data serialization, CLI behavior, desktop integration, CI, dependencies, and regression coverage.',
+    project: 'Mitiquete',
+    scope: 'Software Engineer & Tech Lead work across product delivery and technical direction. The role connects product decisions with reliable implementation.',
+    evidence: [
+      { label: 'Visit Mitiquete', href: 'https://mitiqueteonline.com' },
+    ],
+  },
+  {
+    project: 'Tripeuropa',
+    scope: 'Product engineering work for a travel platform, spanning modern web delivery and the operational details that keep customer-facing systems useful.',
+    evidence: [
+      { label: 'Visit Tripeuropa', href: 'https://tripeuropa.eu' },
+    ],
+  },
+  {
+    project: 'SecureFlow',
+    scope: 'A local-first Rust application-security workflow combining deterministic analysis, human validation, reproducible benchmarks, and offline API inventory.',
+    evidence: [
+      { label: 'Repository', href: 'https://github.com/danielcadev/secureflow' },
+    ],
+  },
+  {
+    project: 'Secure Engine',
+    scope: 'Rust tooling for application security, designed around inspectable analysis and reproducible evidence instead of opaque claims.',
+    evidence: [
+      { label: 'Secure Engine', href: 'https://github.com/usesecure/secure-engine' },
+    ],
+  },
+  {
+    project: 'Open source',
+    scope: 'Small, reviewable contributions across developer tools and Linux ecosystems, with changes that can be read, tested, and discussed in public.',
     evidence: [
       { label: 'Contribution activity', href: 'https://github.com/search?q=is%3Apr+author%3Adanielcadev&type=pullrequests' },
     ],
   },
-  {
-    project: 'UseSecure',
-    scope: 'A local-first Rust analyzer, independently frozen security benchmarks, and a reusable workflow for evidence-backed review and disclosure.',
-    evidence: [
-      { label: 'Engine v0.1.8', href: 'https://github.com/usesecure/secure-engine/releases/tag/v0.1.8' },
-      { label: 'Bench', href: 'https://github.com/usesecure/secure-bench' },
-      { label: 'Skill', href: 'https://github.com/usesecure/secure-skill' },
-    ],
-  },
-  {
-    project: 'Security research & communication',
-    scope: 'Delivered an invited technical talk to researchers at the Max Planck Institute for Security and Privacy on structural security failures in AI-assisted software systems.',
-    evidence: [
-      { label: 'Max Planck Institute for Security and Privacy', href: 'https://www.mpi-sp.org/' },
-    ],
-  },
-  {
-    project: 'CMS Nova',
-    scope: 'A reusable headless CMS foundation with schema-driven content, hybrid persistence, template tooling, localization, media workflows, and role-based administration.',
-    evidence: [
-      { label: 'Repository', href: 'https://github.com/danielcadev/cms-nova-template' },
-    ],
-  },
-  {
-    project: 'Production platforms',
-    scope: 'Modernization across booking, automated quotations, publishing, localization, authentication, PostgreSQL, AWS-backed media, and AI-assisted operations—while preserving search visibility and business continuity.',
-    evidence: [
-      { label: 'Mitiquete', href: 'https://mitiqueteonline.com' },
-      { label: 'Conociendo Colombia', href: 'https://conociendocolombia.com' },
-      { label: 'TripEuropa', href: 'https://tripeuropa.eu' },
-    ],
-  },
 ];
 
-const principles = [
-  { number: '01', title: 'Model boundaries before features.', body: 'I start with ownership, trust, data flow, failure modes, and operational constraints. The interface comes after the system has a shape.' },
-  { number: '02', title: 'Keep authorization close to the action.', body: 'Authentication is not authorization. Every mutation, route, and storage path must preserve tenant, role, and ownership boundaries.' },
-  { number: '03', title: 'Make AI output earn trust.', body: 'Coding agents accelerate implementation, but generated changes still pass typed contracts, tests, security review, and human judgment.' },
-  { number: '04', title: 'Ship evidence, not adjectives.', body: 'Production behavior, reproducible measurements, reviewable changes, and explicit tradeoffs communicate more than inflated titles.' },
+const focusAreas = [
+  { icon: Bot, title: 'AI agents & LLM reliability', body: 'Agentic workflows, clear task boundaries, evaluation-minded delivery, and human review where correctness matters.' },
+  { icon: Braces, title: 'Full-stack systems', body: 'TypeScript, React, Node.js, Python, PostgreSQL, Docker, AWS, and the product judgment to connect them.' },
+  { icon: ShieldCheck, title: 'Application security', body: 'Security tooling in Rust, practical threat-aware engineering, and evidence that makes findings actionable.' },
 ];
 ---
 
 <BaseLayout>
-  <section id="top" class="mx-auto flex w-full max-w-[1440px] flex-col justify-between px-5 pb-8 pt-10 md:px-8 md:pb-10 md:pt-16 lg:px-12">
-    <div class="grid gap-8 lg:grid-cols-12 lg:gap-8">
-      <div class="lg:col-span-9">
-        <div class="mb-6 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-xs uppercase text-muted">
-          <span class="flex items-center gap-2"><span class="h-2 w-2 bg-positive"></span>Software engineer</span>
-          <span class="flex items-center gap-2"><MapPin size={14} stroke-width={1.8} />Colombia / remote</span>
+  <section id="top" class="hero-grid mx-auto w-full max-w-[1440px] px-5 pb-10 pt-12 md:px-8 md:pt-20 lg:px-12 lg:pt-28">
+    <div class="grid gap-10 lg:grid-cols-12 lg:gap-8">
+      <div class="lg:col-span-8">
+        <div class="mb-7 flex flex-wrap gap-2">
+          <span class="role-chip">Software Engineering student</span>
+          <span class="role-chip">Colombia · remote</span>
         </div>
-        <h1 class="max-w-6xl text-6xl font-semibold leading-[0.95] md:text-8xl lg:text-9xl">Daniel<br />Castrillon</h1>
+        <h1 class="max-w-4xl text-5xl font-semibold tracking-[-0.055em] md:text-7xl lg:text-[5.8rem] lg:leading-[0.94]">Daniel Castrillon builds dependable software at the edge of product, AI, and security.</h1>
       </div>
-      <aside class="hidden flex-col justify-end border-l-2 border-accent pl-5 md:flex lg:col-span-3 lg:mb-3">
-        <p class="font-mono text-xs uppercase text-accent">Current focus</p>
-        <p class="mt-3 text-base leading-7 text-muted">Product security, Rust and Linux tooling, applied security research, and dependable AI-assisted engineering.</p>
+      <aside class="border-t-2 border-accent pt-5 lg:col-span-4 lg:mt-12">
+        <p class="font-mono text-xs text-accent">Current direction</p>
+        <p class="mt-3 max-w-sm text-lg leading-8 text-muted">Software engineering internships in AI reliability, backend, full stack, DevOps, and application security.</p>
       </aside>
     </div>
 
-    <div class="mt-8 grid gap-6 border-t border-line pt-6 md:mt-12 md:grid-cols-12 md:gap-8 lg:mt-16">
-      <p class="max-w-3xl text-xl font-medium leading-9 md:col-span-8 md:text-3xl md:leading-10">
-        I build security tooling, Linux infrastructure, and production web systems—with evidence behind every important change.
-      </p>
-      <div class="flex flex-col items-start justify-between gap-6 md:col-span-4 md:items-end">
+    <div class="mt-12 grid gap-8 border-t border-line pt-7 md:mt-16 md:grid-cols-12 lg:mt-20">
+      <p class="max-w-3xl text-xl font-medium leading-9 md:col-span-8 md:text-3xl md:leading-10">I am a Software Engineering student, graduating in April 2028, and a practicing engineer and Tech Lead. I care about shipping systems people can trust, maintain, and improve.</p>
+      <div class="flex flex-col items-start justify-between gap-7 md:col-span-4 md:items-end">
         <div class="flex flex-wrap gap-x-6 gap-y-3 md:justify-end">
-          <a class="text-link" href="#work">Selected work <ArrowDown size={16} stroke-width={1.8} /></a>
-          <a class="text-link" href="https://github.com/danielcadev" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={16} stroke-width={1.8} /></a>
+          <a class="text-link" href="#work">See selected work <ArrowDown aria-hidden="true" size={16} stroke-width={1.8} /></a>
+          <a class="text-link" href="https://github.com/danielcadev" target="_blank" rel="noreferrer">GitHub <ArrowUpRight aria-hidden="true" size={16} stroke-width={1.8} /></a>
         </div>
-        <p class="hidden max-w-xs text-left text-sm leading-6 text-muted md:block md:text-right">Software architecture, product security, and open-source engineering from Colombia.</p>
+        <p class="max-w-xs text-sm leading-6 text-muted md:text-right">Building from Colombia for teams that value thoughtful engineering and visible evidence.</p>
       </div>
     </div>
   </section>
@@ -98,8 +91,8 @@ const principles = [
           index >= 2 && 'border-t border-line lg:border-t-0',
           index > 0 && 'lg:border-l lg:border-line lg:pl-8',
         ]}>
-          <p class="text-4xl font-semibold md:text-5xl">{metric.value}</p>
-          <p class="mt-3 max-w-[12rem] font-mono text-xs leading-5 text-muted">{metric.label}</p>
+          <p class="text-3xl font-semibold tracking-[-0.04em] md:text-4xl">{metric.value}</p>
+          <p class="mt-3 max-w-[14rem] text-sm leading-5 text-muted">{metric.label}</p>
         </div>
       ))}
     </div>
@@ -110,9 +103,9 @@ const principles = [
       <div class="mb-10 grid gap-5 md:grid-cols-12 md:items-end">
         <div class="md:col-span-8">
           <p class="section-label">Selected work</p>
-          <h2 class="mt-4 text-4xl font-semibold leading-tight md:text-5xl">A balanced view of what I build.</h2>
+          <h2 class="mt-4 max-w-3xl text-4xl font-semibold tracking-[-0.045em] md:text-5xl">Production work, public tools, and evidence.</h2>
         </div>
-        <p class="max-w-md text-sm leading-7 text-muted md:col-span-4 md:justify-self-end">Security infrastructure, open-source engineering, reusable foundations, and production modernization—with direct evidence for each area.</p>
+        <p class="max-w-md text-sm leading-7 text-muted md:col-span-4 md:justify-self-end">A concise record of the environments and tools that shape Daniel's present engineering practice.</p>
       </div>
 
       <div class="border-l border-t border-line">
@@ -148,47 +141,47 @@ const principles = [
     </div>
   </section>
 
-  <section id="approach" class="bg-page">
+  <section id="focus" class="bg-page">
     <div class="mx-auto w-full max-w-[1440px] px-5 py-20 md:px-8 md:py-28 lg:px-12 lg:py-32">
       <div class="grid gap-12 lg:grid-cols-12">
         <div class="lg:col-span-4">
-          <p class="section-label">Engineering approach</p>
-          <h2 class="mt-5 max-w-lg text-4xl font-semibold leading-tight md:text-5xl">How I make complex work reviewable.</h2>
+          <p class="section-label">Engineering focus</p>
+          <h2 class="mt-5 max-w-lg text-4xl font-semibold tracking-[-0.045em] md:text-5xl">Strong systems start with clear boundaries.</h2>
         </div>
-        <ol class="border-t border-line lg:col-span-8">
-          {principles.map((principle) => (
-            <li class="grid gap-4 border-b border-line py-8 md:grid-cols-[4rem_1fr_1fr] md:gap-8">
-              <span class="font-mono text-xs text-accent">{principle.number}</span>
-              <h3 class="text-xl font-semibold leading-7">{principle.title}</h3>
-              <p class="text-sm leading-7 text-muted">{principle.body}</p>
-            </li>
+        <div class="border-t border-line lg:col-span-8">
+          {focusAreas.map((area) => (
+            <article class="grid gap-4 border-b border-line py-8 md:grid-cols-[3rem_1fr_1.2fr] md:gap-8">
+              <area.icon aria-hidden="true" class="text-accent" size={22} stroke-width={1.7} />
+              <h3 class="text-xl font-semibold leading-7">{area.title}</h3>
+              <p class="text-sm leading-7 text-muted">{area.body}</p>
+            </article>
           ))}
-        </ol>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="open-source" class="border-y border-line bg-surface">
+  <section id="proof" class="border-y border-line bg-surface">
     <div class="mx-auto grid w-full max-w-[1440px] gap-12 px-5 py-20 md:px-8 md:py-28 lg:grid-cols-12 lg:px-12">
       <div class="lg:col-span-5">
-        <div class="flex h-12 w-12 items-center justify-center border border-line bg-page text-accent"><Terminal size={22} stroke-width={1.7} /></div>
-        <p class="section-label mt-8">Open source + research</p>
-        <h2 class="mt-5 max-w-xl text-4xl font-semibold leading-tight md:text-5xl">Work that can be inspected and challenged.</h2>
+        <div class="flex h-12 w-12 items-center justify-center border border-line bg-page text-accent"><Sparkles aria-hidden="true" size={22} stroke-width={1.7} /></div>
+        <p class="section-label mt-8">How I work</p>
+        <h2 class="mt-5 max-w-xl text-4xl font-semibold tracking-[-0.045em] md:text-5xl">Use AI with discipline. Build with evidence.</h2>
       </div>
       <div class="space-y-10 lg:col-span-7">
         <div class="border-l-2 border-signal pl-6">
-          <div class="flex items-center gap-3 text-sm font-semibold"><GitPullRequest size={18} stroke-width={1.8} />Upstream open source</div>
-          <p class="mt-4 max-w-2xl text-base leading-8 text-muted">I contribute small, reviewable fixes across actively maintained projects. Recent work covers Rust and Linux tooling, structured-data serialization, CLI detection, desktop and AppImage integration, CI hardening, dependencies, and targeted state-management bugs.</p>
+          <div class="flex items-center gap-3 text-sm font-semibold"><GitPullRequest aria-hidden="true" size={18} stroke-width={1.8} />Upstream open source</div>
+          <p class="mt-4 max-w-2xl text-base leading-8 text-muted">Public contributions make it possible to inspect the work itself. Daniel contributes focused fixes across developer tools and Linux ecosystems, with scoped changes and regression coverage where needed.</p>
           <a class="text-link mt-5" href="https://github.com/search?q=is%3Apr+author%3Adanielcadev&type=pullrequests" target="_blank" rel="noreferrer">View contribution activity <ArrowUpRight size={16} stroke-width={1.8} /></a>
         </div>
         <div class="grid gap-8 border-t border-line pt-10 md:grid-cols-2">
           <div>
-            <div class="flex items-center gap-3 text-sm font-semibold"><ShieldCheck size={18} stroke-width={1.8} />Application security</div>
-            <p class="mt-4 text-sm leading-7 text-muted">Built Secure Engine and Secure Bench, and reported reproducible authentication and authorization issues through coordinated private disclosure channels.</p>
+            <div class="flex items-center gap-3 text-sm font-semibold"><ShieldCheck aria-hidden="true" size={18} stroke-width={1.8} />Security and Rust</div>
+            <p class="mt-4 text-sm leading-7 text-muted">SecureFlow and Secure Engine explore local-first, evidence-driven application security in Rust, where findings should remain inspectable and reproducible.</p>
           </div>
           <div>
-            <div class="flex items-center gap-3 text-sm font-semibold"><BadgeCheck size={18} stroke-width={1.8} />Invited research seminar</div>
-            <p class="mt-4 text-sm leading-7 text-muted">Presented structural security failures in AI-assisted software systems to researchers at the Max Planck Institute for Security and Privacy.</p>
+            <div class="flex items-center gap-3 text-sm font-semibold"><BriefcaseBusiness aria-hidden="true" size={18} stroke-width={1.8} />AI reliability</div>
+            <p class="mt-4 text-sm leading-7 text-muted">AI agents are most useful inside an engineering workflow with explicit scope, checks, evaluation, and a human accountable for the final result.</p>
           </div>
         </div>
       </div>
@@ -199,17 +192,17 @@ const principles = [
     <div class="mx-auto grid w-full max-w-[1440px] gap-12 px-5 py-20 md:px-8 md:py-28 lg:grid-cols-12 lg:px-12 lg:py-32">
       <div class="lg:col-span-4">
         <p class="section-label">About</p>
-        <h2 class="mt-5 text-4xl font-semibold leading-tight md:text-5xl">Production first. Evidence throughout.</h2>
+        <h2 class="mt-5 text-4xl font-semibold tracking-[-0.045em] md:text-5xl">Growing through real systems.</h2>
       </div>
       <div class="lg:col-span-8">
-        <p class="max-w-4xl text-2xl font-medium leading-9 md:text-3xl md:leading-10">I am a Colombian software engineer working across product security, Rust and Linux tooling, platform architecture, and AI-assisted development. I care about systems that remain understandable after the demo is over.</p>
+        <p class="max-w-4xl text-2xl font-medium leading-9 md:text-3xl md:leading-10">I am a Colombian Software Engineering student and working engineer. My experience at Mitiquete and Tripeuropa, alongside open-source and security work, keeps my learning grounded in systems people actually use.</p>
         <div class="mt-12 grid gap-8 border-t border-line pt-8 md:grid-cols-3">
-          <div><p class="font-mono text-xs uppercase text-muted">Primary stack</p><p class="mt-3 text-sm leading-7">Rust, TypeScript, JavaScript, Python, SQL, shell</p></div>
-          <div><p class="font-mono text-xs uppercase text-muted">Systems and delivery</p><p class="mt-3 text-sm leading-7">Linux, Fedora, Docker, GitHub Actions, Nix, PostgreSQL, AWS</p></div>
-          <div><p class="font-mono text-xs uppercase text-muted">Working languages</p><p class="mt-3 text-sm leading-7">Spanish native · professional English</p></div>
+          <div><p class="font-mono text-xs text-muted">Education</p><p class="mt-3 text-sm leading-7">Software Engineering · expected April 2028</p></div>
+          <div><p class="font-mono text-xs text-muted">Core stack</p><p class="mt-3 text-sm leading-7">TypeScript, React, Node.js, Python, Rust, PostgreSQL</p></div>
+          <div><p class="font-mono text-xs text-muted">Delivery</p><p class="mt-3 text-sm leading-7">Docker, AWS, application security, AI agents, LLM reliability</p></div>
         </div>
         <div class="mt-12 flex flex-wrap gap-x-8 gap-y-4">
-          <a class="text-link" href="https://github.com/usesecure/secure-engine/releases/tag/v0.1.8" target="_blank" rel="noreferrer">Secure Engine v0.1.8 <ArrowUpRight size={16} stroke-width={1.8} /></a>
+          <a class="text-link" href="https://github.com/danielcadev/secureflow" target="_blank" rel="noreferrer">SecureFlow <ArrowUpRight aria-hidden="true" size={16} stroke-width={1.8} /></a>
           <a class="text-link" href="https://github.com/danielcadev" target="_blank" rel="noreferrer">GitHub profile <ArrowUpRight size={16} stroke-width={1.8} /></a>
         </div>
       </div>
@@ -220,13 +213,13 @@ const principles = [
     <div class="mx-auto w-full max-w-[1440px] px-5 py-16 md:px-8 md:py-20 lg:px-12">
       <div class="grid gap-12 md:grid-cols-12 md:items-end">
         <div class="md:col-span-8">
-          <p class="font-mono text-xs uppercase text-inverse-muted">Start a conversation</p>
-          <h2 class="mt-5 max-w-4xl text-4xl font-semibold leading-tight md:text-6xl">Building something that needs technical ownership?</h2>
+          <p class="font-mono text-xs text-inverse-muted">Start a conversation</p>
+          <h2 class="mt-5 max-w-4xl text-4xl font-semibold tracking-[-0.045em] md:text-6xl">Looking for an engineer who treats reliability as part of the product?</h2>
           <a class="mt-8 inline-flex items-center gap-3 text-xl font-semibold text-signal no-underline" href="mailto:daniel.ca.pe207@gmail.com"><Mail size={22} stroke-width={1.8} />daniel.ca.pe207@gmail.com</a>
         </div>
         <div class="flex flex-col gap-2 text-sm text-inverse-muted md:col-span-4 md:items-end">
-          <p>Madrid, Cundinamarca, Colombia</p>
-          <p>Available for remote collaboration</p>
+          <p>Colombia · remote</p>
+          <p>Open to software engineering internships</p>
         </div>
       </div>
       <div class="mt-16 flex flex-col gap-4 border-t border-inverse-line pt-6 font-mono text-[11px] text-inverse-muted md:flex-row md:items-center md:justify-between">

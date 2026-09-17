@@ -16,30 +16,30 @@
 }
 
 :root {
-  --page: #f3f3ee;
-  --surface: #e9e9e2;
-  --ink: #11120f;
-  --muted: #5d615b;
-  --line: #c9cbc3;
-  --accent: #3157e8;
-  --signal: #ff5a36;
-  --positive: #2f875f;
-  --inverse-line: #343630;
-  --inverse-muted: #a8aba2;
+  --page: #eaf0eb;
+  --surface: #f8faf7;
+  --ink: #14211d;
+  --muted: #53645d;
+  --line: #becbc2;
+  --accent: #175d4b;
+  --signal: #3457c9;
+  --positive: #175d4b;
+  --inverse-line: #44564d;
+  --inverse-muted: #b8c7bc;
   color-scheme: light;
 }
 
 :root[data-theme='dark'] {
-  --page: #11120f;
-  --surface: #1a1c18;
-  --ink: #f3f3ee;
-  --muted: #a8aba2;
-  --line: #343630;
-  --accent: #7891ff;
-  --signal: #ff7658;
-  --positive: #64bd8f;
-  --inverse-line: #c9cbc3;
-  --inverse-muted: #5d615b;
+  --page: #14211d;
+  --surface: #1d2c26;
+  --ink: #edf5ee;
+  --muted: #b8c7bc;
+  --line: #44564d;
+  --accent: #7dd2b6;
+  --signal: #9eb4ff;
+  --positive: #7dd2b6;
+  --inverse-line: #72867a;
+  --inverse-muted: #b8c7bc;
   color-scheme: dark;
 }
 
@@ -56,7 +56,6 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outlin
   font-size: 0.75rem;
   line-height: 1rem;
   text-decoration: none;
-  text-transform: uppercase;
   transition: color 160ms ease;
 }
 .nav-link:hover { color: var(--ink); }
@@ -95,7 +94,46 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outlin
   font-family: var(--font-mono);
   font-size: 0.75rem;
   line-height: 1rem;
-  text-transform: uppercase;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 100;
+  top: 0.75rem;
+  left: 0.75rem;
+  transform: translateY(-160%);
+  border-radius: 0.25rem;
+  background: var(--ink);
+  color: var(--page);
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.skip-link:focus { transform: translateY(0); }
+
+.hero-grid {
+  background-image: linear-gradient(to right, color-mix(in srgb, var(--line) 55%, transparent) 1px, transparent 1px);
+  background-size: 25% 100%;
+}
+
+.role-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.45rem 0.7rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.role-chip::before {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 999px;
+  background: var(--positive);
+  content: '';
 }
 
 .theme-sun { display: none; }

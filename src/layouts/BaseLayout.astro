@@ -10,8 +10,8 @@ interface Props {
 }
 
 const {
-  title = 'Daniel Castrillon | Product Security, Rust & Linux',
-  description = 'Software engineer building product-security tooling, Linux infrastructure, open-source fixes, and production web systems.',
+  title = 'Daniel Castrillon | Software Engineering, AI Reliability & Security',
+  description = 'Software Engineering student and Tech Lead building dependable web systems, AI-assisted workflows, and application-security tooling.',
 } = Astro.props;
 ---
 
@@ -22,7 +22,7 @@ const {
     <meta name="viewport" content="width=device-width" />
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
-    <meta name="theme-color" content="#f3f3ee" />
+    <meta name="theme-color" content="#eaf0eb" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -37,8 +37,9 @@ const {
     </script>
   </head>
   <body class="bg-page text-ink antialiased">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <Header />
-    <main>
+    <main id="main-content" tabindex="-1">
       <slot />
     </main>
   </body>
