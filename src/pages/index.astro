@@ -5,44 +5,39 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 const metrics = [
   { value: '2028', label: 'expected Software Engineering graduation · April' },
   { value: 'Mitiquete', label: 'Software Engineer & Tech Lead' },
-  { value: 'Rust', label: 'SecureFlow and Secure Engine work' },
-  { value: 'Remote', label: 'internship-ready across global teams' },
+  { value: '336', label: 'Secure Bench scanner/case combinations in its certified study' },
+  { value: 'GHSA', label: 'public responsible-disclosure record' },
 ];
 
 const selectedWork = [
   {
-    project: 'Mitiquete',
-    scope: 'Software Engineer & Tech Lead work across product delivery and technical direction. The role connects product decisions with reliable implementation.',
+    project: 'Production platforms',
+    scope: 'Led software architecture and AI-assisted engineering at Mitiquete, with product work across travel-platform discovery, quotations, booking, publishing, authentication, PostgreSQL, and AWS-backed media.',
     evidence: [
       { label: 'Visit Mitiquete', href: 'https://mitiqueteonline.com' },
-    ],
-  },
-  {
-    project: 'Tripeuropa',
-    scope: 'Product engineering work for a travel platform, spanning modern web delivery and the operational details that keep customer-facing systems useful.',
-    evidence: [
       { label: 'Visit Tripeuropa', href: 'https://tripeuropa.eu' },
     ],
   },
   {
     project: 'SecureFlow',
-    scope: 'A local-first Rust application-security workflow combining deterministic analysis, human validation, reproducible benchmarks, and offline API inventory.',
+    scope: 'A local-first Rust trust and evidence layer for authorized security research. It combines deterministic analysis, contextual review, reproducible evaluation, a versioned knowledge base, offline API inventory, and optional AI agents; human validation stays authoritative.',
     evidence: [
       { label: 'Repository', href: 'https://github.com/danielcadev/secureflow' },
     ],
   },
   {
     project: 'Secure Engine',
-    scope: 'Rust tooling for application security, designed around inspectable analysis and reproducible evidence instead of opaque claims.',
+    scope: 'A local-first Rust analyzer for JavaScript and TypeScript. It follows untrusted data across files and helpers, then emits reproducible source-to-sink evidence through a CLI, native desktop UI, JSON, and SARIF.',
     evidence: [
       { label: 'Secure Engine', href: 'https://github.com/usesecure/secure-engine' },
     ],
   },
   {
-    project: 'Open source',
-    scope: 'Small, reviewable contributions across developer tools and Linux ecosystems, with changes that can be read, tested, and discussed in public.',
+    project: 'Secure Bench',
+    scope: 'An independent, local-first Rust benchmark harness for static security analyzers. Its versioned contracts separate metrics, evidence, provenance, and failure accounting. Phase 30 certifies 336 scanner/case combinations with no scanner retries; it is explicitly a post-open recovery study, not a scanner ranking.',
     evidence: [
-      { label: 'Contribution activity', href: 'https://github.com/search?q=is%3Apr+author%3Adanielcadev&type=pullrequests' },
+      { label: 'Repository', href: 'https://github.com/usesecure/secure-bench' },
+      { label: 'Phase 30 certification', href: 'https://github.com/usesecure/secure-bench/blob/main/phase30/report.md' },
     ],
   },
 ];
@@ -103,9 +98,9 @@ const focusAreas = [
       <div class="mb-10 grid gap-5 md:grid-cols-12 md:items-end">
         <div class="md:col-span-8">
           <p class="section-label">Selected work</p>
-          <h2 class="mt-4 max-w-3xl text-4xl font-semibold tracking-[-0.045em] md:text-5xl">Production work, public tools, and evidence.</h2>
+          <h2 class="mt-4 max-w-3xl text-4xl font-semibold tracking-[-0.045em] md:text-5xl">Production systems and public security tools.</h2>
         </div>
-        <p class="max-w-md text-sm leading-7 text-muted md:col-span-4 md:justify-self-end">A concise record of the environments and tools that shape Daniel's present engineering practice.</p>
+        <p class="max-w-md text-sm leading-7 text-muted md:col-span-4 md:justify-self-end">A focused set of shipped platforms and inspectable tools, each paired with public evidence.</p>
       </div>
 
       <div class="border-l border-t border-line">
@@ -165,23 +160,28 @@ const focusAreas = [
     <div class="mx-auto grid w-full max-w-[1440px] gap-12 px-5 py-20 md:px-8 md:py-28 lg:grid-cols-12 lg:px-12">
       <div class="lg:col-span-5">
         <div class="flex h-12 w-12 items-center justify-center border border-line bg-page text-accent"><Sparkles aria-hidden="true" size={22} stroke-width={1.7} /></div>
-        <p class="section-label mt-8">How I work</p>
-        <h2 class="mt-5 max-w-xl text-4xl font-semibold tracking-[-0.045em] md:text-5xl">Use AI with discipline. Build with evidence.</h2>
+        <p class="section-label mt-8">Public record</p>
+        <h2 class="mt-5 max-w-xl text-4xl font-semibold tracking-[-0.045em] md:text-5xl">Use AI with discipline. Make the work inspectable.</h2>
       </div>
       <div class="space-y-10 lg:col-span-7">
         <div class="border-l-2 border-signal pl-6">
           <div class="flex items-center gap-3 text-sm font-semibold"><GitPullRequest aria-hidden="true" size={18} stroke-width={1.8} />Upstream open source</div>
-          <p class="mt-4 max-w-2xl text-base leading-8 text-muted">Public contributions make it possible to inspect the work itself. Daniel contributes focused fixes across developer tools and Linux ecosystems, with scoped changes and regression coverage where needed.</p>
+          <p class="mt-4 max-w-2xl text-base leading-8 text-muted">Public contributions make it possible to inspect the work itself. Daniel contributes focused fixes across developer tools and Linux ecosystems, including CLI behavior, desktop integration, CI, dependencies, and regression coverage.</p>
           <a class="text-link mt-5" href="https://github.com/search?q=is%3Apr+author%3Adanielcadev&type=pullrequests" target="_blank" rel="noreferrer">View contribution activity <ArrowUpRight size={16} stroke-width={1.8} /></a>
         </div>
         <div class="grid gap-8 border-t border-line pt-10 md:grid-cols-2">
           <div>
-            <div class="flex items-center gap-3 text-sm font-semibold"><ShieldCheck aria-hidden="true" size={18} stroke-width={1.8} />Security and Rust</div>
-            <p class="mt-4 text-sm leading-7 text-muted">SecureFlow and Secure Engine explore local-first, evidence-driven application security in Rust, where findings should remain inspectable and reproducible.</p>
+            <div class="flex items-center gap-3 text-sm font-semibold"><ShieldCheck aria-hidden="true" size={18} stroke-width={1.8} />Responsible disclosure</div>
+            <p class="mt-4 text-sm leading-7 text-muted">Reported the Moderate Trigger.dev Slack OAuth integration-CSRF advisory, fixed in 4.5.12, and submitted a coordinated RustDesk report whose related fix was merged.</p>
+            <div class="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+              <a class="text-link" href="https://github.com/triggerdotdev/trigger.dev/security/advisories/GHSA-hc5h-gqhc-4h79" target="_blank" rel="noreferrer">GHSA-hc5h-gqhc-4h79 <ArrowUpRight aria-hidden="true" size={14} stroke-width={1.8} /></a>
+              <a class="text-link" href="https://github.com/rustdesk/rustdesk/pull/15693" target="_blank" rel="noreferrer">RustDesk fix <ArrowUpRight aria-hidden="true" size={14} stroke-width={1.8} /></a>
+            </div>
           </div>
           <div>
-            <div class="flex items-center gap-3 text-sm font-semibold"><BriefcaseBusiness aria-hidden="true" size={18} stroke-width={1.8} />AI reliability</div>
-            <p class="mt-4 text-sm leading-7 text-muted">AI agents are most useful inside an engineering workflow with explicit scope, checks, evaluation, and a human accountable for the final result.</p>
+            <div class="flex items-center gap-3 text-sm font-semibold"><BriefcaseBusiness aria-hidden="true" size={18} stroke-width={1.8} />AI systems and research</div>
+            <p class="mt-4 text-sm leading-7 text-muted">AI agents work best inside explicit task scopes, deterministic controls, automated checks, reproducible evaluation, and human validation. Daniel also delivered an invited MPI-SP talk on structural security risks in AI-assisted software systems.</p>
+            <a class="text-link mt-4" href="https://github.com/danielcadev/danielcadev" target="_blank" rel="noreferrer">Profile and public work <ArrowUpRight aria-hidden="true" size={14} stroke-width={1.8} /></a>
           </div>
         </div>
       </div>
@@ -195,11 +195,11 @@ const focusAreas = [
         <h2 class="mt-5 text-4xl font-semibold tracking-[-0.045em] md:text-5xl">Growing through real systems.</h2>
       </div>
       <div class="lg:col-span-8">
-        <p class="max-w-4xl text-2xl font-medium leading-9 md:text-3xl md:leading-10">I am a Colombian Software Engineering student and working engineer. My experience at Mitiquete and Tripeuropa, alongside open-source and security work, keeps my learning grounded in systems people actually use.</p>
+        <p class="max-w-4xl text-2xl font-medium leading-9 md:text-3xl md:leading-10">I am a Colombian Software Engineering student and working engineer. Mitiquete, Tripeuropa, open source, security research, and public Rust tooling keep my learning grounded in systems people actually use.</p>
         <div class="mt-12 grid gap-8 border-t border-line pt-8 md:grid-cols-3">
           <div><p class="font-mono text-xs text-muted">Education</p><p class="mt-3 text-sm leading-7">Software Engineering · expected April 2028</p></div>
-          <div><p class="font-mono text-xs text-muted">Core stack</p><p class="mt-3 text-sm leading-7">TypeScript, React, Node.js, Python, Rust, PostgreSQL</p></div>
-          <div><p class="font-mono text-xs text-muted">Delivery</p><p class="mt-3 text-sm leading-7">Docker, AWS, application security, AI agents, LLM reliability</p></div>
+          <div><p class="font-mono text-xs text-muted">Product and backend</p><p class="mt-3 text-sm leading-7">TypeScript, React, Node.js, Python, PostgreSQL, authentication and authorization</p></div>
+          <div><p class="font-mono text-xs text-muted">Systems and delivery</p><p class="mt-3 text-sm leading-7">Rust, Docker, AWS, Linux, GitHub Actions, AI agents, LLM reliability</p></div>
         </div>
         <div class="mt-12 flex flex-wrap gap-x-8 gap-y-4">
           <a class="text-link" href="https://github.com/danielcadev/secureflow" target="_blank" rel="noreferrer">SecureFlow <ArrowUpRight aria-hidden="true" size={16} stroke-width={1.8} /></a>
