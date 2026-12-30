@@ -24,10 +24,6 @@ With a standard error of 35 radiocarbon years, the median 95% date set contained
 
 The excess at 125 GeV reached 3.02σ at that fixed mass. Its significance fell to 1.98σ after accounting for the search across 46 masses. I used lepton energies and momenta to reconstruct the masses of 278 CMS candidates. Of these, 40 fell in the search window. I compared the observed peak with the strongest peak in each of 100,000 background-only trials. The simplified public sample and assumed background model limit the comparison. The excess falls short of discovery.
 
-### CERN LHC electroweak study
-
-Raw forward–backward asymmetry changed sign across the Z resonance in 8,876,654 muon pairs. These are detector-level measurements. Structured residuals and momentum calibration shifts prevent a precision measurement of the Z mass or width.
-
 ### LIGO gravitational waves
 
 In a search for additional gravitational waves, 0 of 34 blind coincidences passed the false-alarm threshold. Short windows around known mergers and a sparse template bank leave other mergers possible. This search cannot estimate a population rate.
@@ -61,10 +57,6 @@ Relative distances from 1,473 Pantheon+ supernovae favored present acceleration 
 The decay model predicted 505 aftershocks over 26 days. The archive recorded 521, with large errors in individual sequences. The revised catalog may miss early events. The stationary baseline is weak, and retrospective scores cannot establish live forecast performance.
 
 ## Related studies
-
-### Superconductor prediction
-
-On unseen families, mean absolute error was 26.88 K for the ensemble and 24.27 K for Extra Trees. Across 21,263 critical temperature measurements, nominal 90% split conformal intervals covered only 51.1% of held-out measurements. Performance varied by family. The calibration pool excluded the test family, and a novelty score did not reliably identify predictions to keep.
 
 ### Chemical holdouts
 
