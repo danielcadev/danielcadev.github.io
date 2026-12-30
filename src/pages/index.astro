@@ -23,6 +23,13 @@ const projects = [
     result: '8 of 1,655 months',
     text: 'How much can the eclipse table in the Dresden Codex tell us about its original schedule? Only eight months distinguish five proposed restart orders. The interactive audit also tests the Venus, Mars and seasonal tables.',
     links: [['Explore', '/the-maya-sky/'], ['Source', profile + 'the-maya-sky'], ['DOI 10.5281/zenodo.25733512', 'https://doi.org/10.5281/zenodo.25733512']]
+  },
+  {
+    field: '3D reconstruction',
+    name: 'Papyrus Atlas',
+    result: '27 original mesh faces recovered',
+    text: 'I tested two ways to repair gaps in 3D surfaces of carbonized Herculaneum papyri. On a Paris4 test graph, boundary grafting recovered 27 faces that matched the reference labels. This test measures geometry, not text recovery.',
+    links: [['Source', profile + 'papyrus-atlas'], ['Geometry results', profile + 'papyrus-atlas#measured-beforeafter-geometry']]
   }
 ];
 const contributions = [
@@ -31,14 +38,6 @@ const contributions = [
   ['ScrollFiesta', 'Hob3rMallow/scrollfiesta_public', '29', 'Rejected coincident triangles during mesh hole filling.'],
   ['Gitoxide', 'GitoxideLabs/gitoxide', '2841', 'Let GIT_WORK_TREE override core.bare.'],
   ['Nushell', 'nushell/nushell', '18735', 'Fixed how save writes structured data to text files.']
-];
-const studies = [
-  ['CERN · Electroweak dimuons', 'cern-lhc-electroweak-en'],
-  ['CERN · Four-lepton Higgs search', 'cern-higgs-4lepton-audit'],
-  ['Four-Domain OOD', 'four-domain-scientific-ood-paper'],
-  ['Papyrus Atlas', 'papyrus-atlas'],
-  ['LIGO · Subthreshold audit', 'gw-ligo-subthreshold-audit'],
-  ['SuperCon · Critical temperature', 'supercon-tc-deep']
 ];
 ---
 <BaseLayout>
@@ -76,10 +75,6 @@ const studies = [
     </div>
     <ul>{contributions.map(([name, repo, id, text]) =>
       <li><a href={github + repo + '/pull/' + id}>{name} #{id} ↗</a><span>{text}</span></li>)}</ul>
-  </section>
-  <section class="split">
-    <div><h2>Further studies</h2><a href="/research/#projects">Browse all 15 archive entries →</a></div>
-    <div class="studies">{studies.map(([name, slug]) => <a href={profile + slug}>{name} ↗</a>)}</div>
   </section>
   <footer id="contact" class="row"><a href="mailto:daniel.ca.pe207@gmail.com">daniel.ca.pe207@gmail.com</a><a href="#top">Back to top ↑</a></footer>
 </BaseLayout>
