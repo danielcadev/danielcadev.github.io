@@ -30,6 +30,10 @@ p {max-width:59ch; margin:1rem 0 0}
 #focus {color:var(--accent); font-weight:650; margin-top:1.5rem; max-width:none}
 .projects,.split {display:grid; gap:2.6vw}
 .projects {grid-template-columns:repeat(2,1fr); margin:1.45rem 0 4rem}
+.projects article:first-child {grid-column:1/-1}
+.projects article:first-child p {max-width:94ch}
+.split ul + small {display:block; margin-top:2rem}
+li .links {margin-top:.35rem}
 article {display:flex; flex-direction:column; border-top:2px solid var(--accent); padding-top:1rem}
 small {font: .8rem 'IBM Plex Mono',monospace; color:var(--accent)}
 strong {font-weight:750}

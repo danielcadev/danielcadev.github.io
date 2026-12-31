@@ -2,7 +2,15 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 const github = 'https://github.com/';
 const profile = github + 'danielcadev/';
+const engine = profile + 'analogue-gravity-engine';
 const projects = [
+  {
+    field: 'Analogue gravity',
+    name: 'Analogue Gravity Engine',
+    result: '4.876× directional asymmetry',
+    text: 'In my rotating vortex simulation, an estimated 229.24 parts per million of the incoming energy moved from mode −1 to +1, compared with 47.01 in reverse. A cubic Born expansion through O(ε³) predicted the zero-circulation slope of the normalized contrast within 2% in all 231 tests, up to ε = 0.1481, just below the boundary limit of 4/27.',
+    links: [['Source', engine], ['Manuscript (PDF)', engine + '/blob/main/paper/manuscript.pdf'], ['DOI 10.5281/zenodo.25834630', 'https://doi.org/10.5281/zenodo.25834630']]
+  },
   {
     field: 'Gravitational waves',
     name: 'GW Matched-Filter Engine v2',
@@ -70,11 +78,23 @@ const contributions = [
     </div>
   </section>
   <section id="proof" class="split">
-    <div><h2>Open-Source Systems Engineering</h2>
-      <p>20 pull requests merged across 9 external repositories. Here are five changes to GPU code, mesh processing and developer tools.</p>
+    <div><h2>Security Advisories &amp; Open Source</h2>
+      <p>I reported two security issues and contributed <a href="https://github.com/search?type=pullrequests&amp;q=is%3Apr+is%3Amerged+author%3Adanielcadev+-user%3Adanielcadev">20 merged pull requests</a> across nine external repositories.</p>
     </div>
-    <ul>{contributions.map(([name, repo, id, text]) =>
+    <div>
+      <small>Published advisories</small>
+      <ul>
+        <li><strong>Trigger.dev</strong><div>Missing session binding in Slack OAuth allowed unauthorized workspace linking.
+          <div class="links"><a href="https://www.cve.org/CVERecord?id=CVE-2026-114072">CVE-2026-114072 ↗</a><a href={github + 'triggerdotdev/trigger.dev/security/advisories/GHSA-hc5h-gqhc-4h79'}>GHSA-hc5h-gqhc-4h79 ↗</a></div>
+        </div></li>
+        <li><strong>go-task/task</strong><div>A predictable shared Git cache allowed one user to substitute another’s Taskfile. Co-reported.
+          <div class="links"><a href={github + 'go-task/task/security/advisories/GHSA-679p-658w-m3wr'}>GHSA-679p-658w-m3wr ↗</a></div>
+        </div></li>
+      </ul>
+      <small>Selected merged pull requests</small>
+      <ul>{contributions.map(([name, repo, id, text]) =>
       <li><a href={github + repo + '/pull/' + id}>{name} #{id} ↗</a><span>{text}</span></li>)}</ul>
+    </div>
   </section>
   <footer id="contact" class="row"><a href="mailto:daniel.ca.pe207@gmail.com">daniel.ca.pe207@gmail.com</a><a href="#top">Back to top ↑</a></footer>
 </BaseLayout>
